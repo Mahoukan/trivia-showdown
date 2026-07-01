@@ -1,0 +1,46 @@
+{
+  "id": "sample-grid",
+  "name": "Sample Grid",
+  "rounds": {
+    "round1": {
+      "name": "Warm Up",
+      "categories": [
+        {
+          "name": "Movies",
+          "prompts": [
+            {
+              "id": "round1-movies-200",
+              "value": 200,
+              "prompt": "This purple villain snapped away half the universe.",
+              "answer": "Thanos",
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    "round2": {
+      "name": "Power Round",
+      "categories": [
+        {
+          "name": "Actors",
+          "prompts": [
+            {
+              "id": "round2-actors-400",
+              "value": 400,
+              "prompt": "This is a sample Risk Tile prompt.",
+              "answer": "Sample Answer",
+              "type": "risk"
+            }
+          ]
+        }
+      ]
+    },
+    "final": {
+      "name": "Face-a-Face",
+      "category": "Sample Final",
+      "prompt": "This is the sample final prompt.",
+      "answer": "Sample Final Answer"
+    }
+  }
+}
